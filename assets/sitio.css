@@ -92,6 +92,10 @@ article.post{padding:56px 0 40px;}
 .post-card{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:border-color .2s;}
 .post-card:hover{border-color:var(--gold);}
 .post-card h2{font-size:24px;margin-bottom:8px;}
+.post-card img.mini{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:12px;margin:0 0 16px;}
+.post-card:has(img.mini){display:grid;grid-template-columns:300px 1fr;gap:24px;align-items:center;}
+.post-card:has(img.mini) img.mini{margin:0;grid-row:span 2;}
+@media (max-width:700px){.post-card:has(img.mini){display:block;}.post-card:has(img.mini) img.mini{margin:0 0 14px;}}
 .post-card p{color:var(--muted);font-size:15px;}
 .post-card .more{color:var(--gold-2);font-weight:600;font-size:14px;margin-top:10px;display:inline-block;}
 
