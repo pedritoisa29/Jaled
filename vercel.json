@@ -20,6 +20,10 @@
     {
       "source": "/links",
       "destination": "/links.html"
+    },
+    {
+      "source": "/libro",
+      "destination": "/libro.html"
     }
   ]
 }
