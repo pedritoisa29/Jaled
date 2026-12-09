@@ -24,6 +24,10 @@
     {
       "source": "/libro",
       "destination": "/libro.html"
+    },
+    {
+      "source": "/milibro",
+      "destination": "/milibro.html"
     }
   ]
 }
